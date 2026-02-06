@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 프롬프트 학습 플랫폼</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app" id="app">
+  
+  <!-- 헤더 -->
+  <header class="header">
+    <div class="header-content">
+      <button class="mobile-toggle" id="sidebarToggle" aria-label="케이스 목록">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      
+      <div class="brand">
+        <div class="logo">🤖</div>
+        <div class="title">
+          <h1>인공지능 자동화 가이드라인</h1>
+          <p class="subtitle">실무 자동화 학습 플랫폼</p>
+        </div>
+      </div>
+      
+      <div class="header-actions">
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="케이스 검색...">
+          <button class="search-btn" id="searchBtn">🔍</button>
+        </div>
+        <button class="mobile-toggle" id="docToggle" aria-label="학습 자료">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 모바일 오버레이 -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- 메인 레이아웃 -->
+  <main class="main-layout">
+    
+    <!-- 왼쪽: 케이스 리스트 -->
+    <aside class="case-sidebar" id="caseSidebar">
+      <div class="sidebar-header">
+        <h2>케이스 목록</h2>
+        <button class="toggle-btn" id="toggleCases">◀</button>
+      </div>
+      
+      <div class="case-list" id="caseList">
+        <!-- 케이스 카드들이 여기 렌더링됨 -->
+      </div>
+    </aside>
+
+    <!-- 중앙: 대화 뷰 -->
+    <section class="chat-view" id="chatView">
+      <div class="chat-header">
+        <div class="case-info">
+          <h2 id="chatTitle">케이스를 선택하세요</h2>
+          <div class="case-meta">
+            <span class="badge" id="caseDifficulty"></span>
+            <span class="badge" id="caseRole"></span>
+          </div>
+        </div>
+        
+        <div class="view-controls">
+          <button class="view-btn active" data-view="chat">💬 대화</button>
+          <button class="view-btn" data-view="flow">📊 흐름도</button>
+        </div>
+      </div>
+
+      <div class="chat-bg" id="chatBg"></div>
+      
+      <div class="chat-messages" id="chatMessages">
+        <!-- 메시지들이 여기 렌더링됨 -->
+      </div>
+
+      <div class="empty-state" id="emptyState">
+        <div class="empty-icon">📚</div>
+        <h3>케이스를 선택해주세요</h3>
+        <p>왼쪽 목록에서 학습하고 싶은 케이스를 선택하세요</p>
+      </div>
+    </section>
+
+    <!-- 오른쪽: 문서 패널 -->
+    <aside class="doc-panel" id="docPanel">
+      <div class="panel-header">
+        <h2>학습 자료</h2>
+        <button class="toggle-btn" id="toggleDocs">▶</button>
+      </div>
+
+      <div class="doc-tabs" id="docTabs">
+        <button class="doc-tab active" data-doc="guide">📖 설명서</button>
+        <button class="doc-tab" data-doc="faq">❓ FAQ</button>
+        <button class="doc-tab" data-doc="tips">💡 팁</button>
+        <button class="doc-tab" data-doc="prompts">🎯 프롬프트</button>
+      </div>
+
+      <div class="doc-content" id="docContent">
+        <!-- 문서 내용이 여기 렌더링됨 -->
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- 토스트 알림 -->
+  <div class="toast" id="toast"></div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

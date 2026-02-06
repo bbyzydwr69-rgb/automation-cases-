@@ -1,0 +1,156 @@
+{
+  "cases": [
+    {
+      "id": "case1",
+      "title": "사무직 - 엑셀 보고서 자동화",
+      "description": "사무직 업무 자동화 전문 PM - 엑셀 매크로와 보고서 자동화에 특화",
+      "ai": "제미나이",
+      "difficulty": "초급",
+      "tags": ["엑셀", "보고서", "이메일"],
+      "theme": {
+        "primary": "#4263eb",
+        "secondary": "#5c7cfa",
+        "accent": "#748ffc"
+      }
+    },
+    {
+      "id": "case2",
+      "title": "프리랜서 - 견적서/청구서 자동화",
+      "description": "프리랜서 업무 자동화 전문 PM - 문서 생성과 이메일 자동화에 특화",
+      "ai": "지피티",
+      "difficulty": "초급",
+      "tags": ["문서", "계산", "발송"],
+      "theme": {
+        "primary": "#10a37f",
+        "secondary": "#1abc9c",
+        "accent": "#16c784"
+      }
+    },
+    {
+      "id": "case3",
+      "title": "콘텐츠 제작자 - 플랫폼 관리 자동화",
+      "description": "콘텐츠 제작자 자동화 전문 PM - 다중 플랫폼 업로드 준비 자동화에 특화",
+      "ai": "클로드",
+      "difficulty": "초-중급",
+      "tags": ["SNS", "콘텐츠", "일정"],
+        "theme": {
+        "primary": "#d97706",
+        "secondary": "#f59e0b",
+        "accent": "#fbbf24"
+      }
+    },
+    {
+      "id": "case4",
+      "title": "마케터 - SNS 콘텐츠 일정 관리",
+      "description": "마케터 업무 자동화 전문 PM - SNS 콘텐츠 일정 관리와 성과 분석에 특화",
+      "ai": "지피티",
+      "difficulty": "초-중급",
+      "tags": ["마케팅", "SNS", "데이터"],
+      "theme": {
+        "primary": "#10a37f",
+        "secondary": "#1abc9c",
+        "accent": "#16c784"
+      }
+    },
+    {
+      "id": "case5",
+      "title": "개발자 - 코드 리뷰 자동화",
+      "description": "개발자 업무 자동화 전문 PM - 코드 리뷰와 문서 생성 자동화에 특화",
+      "ai": "클로드",
+      "difficulty": "중급",
+      "tags": ["개발", "GitHub", "문서"],
+      "theme": {
+        "primary": "#d97706",
+        "secondary": "#f59e0b",
+        "accent": "#fbbf24"
+      }
+    },
+    {
+      "id": "case6",
+      "title": "취준생 - 지원서 버전 관리",
+      "description": "취업 준비 자동화 전문 PM - 지원서 버전 관리와 일정 관리에 특화",
+      "ai": "제미나이",
+      "difficulty": "초급",
+      "tags": ["취업", "문서", "일정"],
+      "theme": {
+        "primary": "#4263eb",
+        "secondary": "#5c7cfa",
+        "accent": "#748ffc"
+      }
+    },
+    {
+      "id": "case7",
+      "title": "영업/세일즈 - CRM 관리 자동화",
+      "description": "영업 업무 자동화 전문 PM - CRM 관리와 고객 Follow-up 자동화에 특화",
+      "ai": "지피티",
+      "difficulty": "초-중급",
+      "tags": ["영업", "CRM", "보고서"],
+      "theme": {
+        "primary": "#10a37f",
+        "secondary": "#1abc9c",
+        "accent": "#16c784"
+      }
+    },
+    {
+      "id": "case8",
+      "title": "쇼핑몰 운영자 - 상품 등록 자동화",
+      "description": "쇼핑몰 운영 자동화 전문 PM - 상품 등록과 재고 관리 자동화에 특화",
+      "ai": "클로드",
+      "difficulty": "중급",
+      "tags": ["쇼핑몰", "재고", "CS"],
+      "theme": {
+        "primary": "#d97706",
+        "secondary": "#f59e0b",
+        "accent": "#fbbf24"
+      }
+    },
+    {
+      "id": "case9",
+      "title": "강사/교육자 - 과제 관리 자동화",
+      "description": "교육 업무 자동화 전문 PM - 과제 수집과 성적 관리 자동화에 특화",
+      "ai": "제미나이",
+      "difficulty": "초급",
+      "tags": ["교육", "과제", "성적"],
+      "theme": {
+        "primary": "#4263eb",
+        "secondary": "#5c7cfa",
+        "accent": "#748ffc"
+      }
+    },
+    {
+      "id": "case10",
+      "title": "디자이너 - 파일 관리 자동화",
+      "description": "디자이너 업무 자동화 전문 PM - 파일 정리와 버전 관리 자동화에 특화",
+      "ai": "지피티",
+      "difficulty": "초-중급",
+      "tags": ["디자인", "파일", "포트폴리오"],
+      "theme": {
+        "primary": "#10a37f",
+        "secondary": "#1abc9c",
+        "accent": "#16c784"
+      }
+    }
+  ],
+  "docs": [
+    {
+      "id": "guide",
+      "title": "설명서",
+      "icon": "📘"
+    },
+    {
+      "id": "faq",
+      "title": "FAQ",
+      "icon": "❓"
+    },
+    {
+      "id": "tips",
+      "title": "케이스별 팁",
+      "icon": "💡"
+    },
+    {
+      "id": "prompts",
+      "title": "프롬프트 30개",
+      "icon": "🎯"
+    }
+  ]
+}
